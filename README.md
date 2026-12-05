@@ -110,7 +110,7 @@ HEAD
 
 ## Automated Testing
 
-```bash
+bash
 pip install -r requirements.txt
 python -m pytest -v
 ```
