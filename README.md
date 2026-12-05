@@ -132,8 +132,3 @@ Ashish Patle
 ## Project Objective
 
 To gain practical experience in backend development, cloud computing, containerization, CI/CD, and DevOps practices.
-
-## Author
-
-Ashish Patle
->>>>>>> 978ffc7d56d17a04c9539f5da008ff20184d1bc4
