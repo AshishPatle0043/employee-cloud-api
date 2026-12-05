@@ -1,5 +1,6 @@
 # Employee Cloud API
 
+<<<<<<< HEAD
 A cloud-based Employee Management REST API developed using Python FastAPI, MySQL, Docker and Amazon Web Services.
 
 ## Features
@@ -32,6 +33,36 @@ A cloud-based Employee Management REST API developed using Python FastAPI, MySQL
 - AWS ECR
 - AWS IAM
 - AWS Systems Manager
+=======
+A cloud-based Employee Management API built using Python FastAPI and Docker, designed for deployment on AWS Cloud.
+
+## Current Features
+
+- FastAPI REST API
+- Swagger API documentation
+- Health check endpoint
+- Docker containerization
+
+## Planned Features
+
+- Employee CRUD operations
+- MySQL database integration
+- AWS EC2 deployment
+- AWS RDS database integration
+- AWS S3 document storage
+- AWS ECR container registry
+- GitHub Actions CI/CD pipeline
+- AWS CloudWatch monitoring
+
+## Technology Stack
+
+- Python
+- FastAPI
+- MySQL (planned)
+- Docker
+- Git and GitHub
+- Amazon Web Services (AWS)
+>>>>>>> 978ffc7d56d17a04c9539f5da008ff20184d1bc4
 
 ## Clone Repository
 
@@ -40,6 +71,7 @@ git clone https://github.com/AshishPatle0043/employee-cloud-api.git
 cd employee-cloud-api
 ```
 
+<<<<<<< HEAD
 ## Environment Configuration
 
 Copy `.env.example` to `.env` and configure your database credentials.
@@ -48,6 +80,13 @@ Copy `.env.example` to `.env` and configure your database credentials.
 
 ```bash
 docker compose up --build -d
+=======
+## Run Using Docker
+
+```bash
+docker build -t employee-cloud-api .
+docker run -d -p 8000:8000 --name employee-api employee-cloud-api
+>>>>>>> 978ffc7d56d17a04c9539f5da008ff20184d1bc4
 ```
 
 ## API Documentation
@@ -58,6 +97,7 @@ http://localhost:8000/docs
 
 http://localhost:8000/health
 
+<<<<<<< HEAD
 ## API Endpoints
 
 | Method | Endpoint | Description |
@@ -92,3 +132,12 @@ This project is intended for learning and demonstration. Authentication, authori
 ## Author
 
 Ashish Patle
+=======
+## Project Objective
+
+To gain practical experience in backend development, cloud computing, containerization, CI/CD, and DevOps practices.
+
+## Author
+
+Ashish Patle
+>>>>>>> 978ffc7d56d17a04c9539f5da008ff20184d1bc4
